@@ -1,4 +1,3 @@
-This is Student management 
-system
-
+This is Student management system
 login page will added 
+new line
